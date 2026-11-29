@@ -1,8 +1,8 @@
 class Udp2rawMultiplatform < Formula
   desc "Multi-platform(cross-platform) version of udp2raw-tunnel client"
   homepage "https://github.com/wangyu-/udp2raw-multiplatform"
-  url "https://github.com/wangyu-/udp2raw-multiplatform/archive/refs/tags/20230206.0.tar.gz"
-  sha256 "a4c2aece9e302a7895319efe940e5693522bafe9ae35b3f8088f091b35599e8a"
+  url "https://github.com/wangyu-/udp2raw-multiplatform/archive/refs/tags/20261129.0.tar.gz"
+  sha256 "e2cbe6ce7fd519c43e35c764e1eecee704a091e8873d4d1903a66ea56669a762"
   license "MIT"
 
   bottle do
